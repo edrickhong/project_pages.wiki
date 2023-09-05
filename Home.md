@@ -19,3 +19,5 @@ Toy game engine. Several key features will be demo'ed below
 ### Custom Metaprogramming
 
 ### Live Code Editing
+
+## Research -- + TODO: path sim and particles
