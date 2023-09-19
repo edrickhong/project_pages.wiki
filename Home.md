@@ -14,7 +14,8 @@ Above is the final results of the simple ray tracer by shooting rays from the ca
 ## Cu engine
 Toy game engine. Several key features will be demo'ed below
 
-### Virtual Textures
+### Virtual Textures (VT)
+![](https://media.giphy.com/media/1OKwR6bOoJRlV4BupC/giphy-downsized-large.gif)
 
 ### Custom Metaprogramming
 
