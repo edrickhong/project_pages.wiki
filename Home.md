@@ -43,16 +43,19 @@ A custom C parser was created to read C structs and generate information about t
 
 The above file is automatically generated for any tagged structs. Having their named fields and memory offsets, and being able to generically loop over any meta-data information allows direct access to view and modify in memory items without specialized code paths nor a scripting language that executes separate from the main engine. 
 
-//TODO
+![](https://media.giphy.com/media/cGEcDzk4sYh5AY15V3/giphy-downsized-large.gif)
+![](https://media.giphy.com/media/XXscO6gHclZZHovGzj/giphy-downsized-large.gif)
+![ERROR](https://media.giphy.com/media/tBy4mWx3FDkIOjW2Rm/giphy-downsized-large.gif)
 
 The above showcases variables being edited in editor at runtime and the combination of the dynamic code reload to arbitrarily add new structs to the engine which are then used as components like in an entity component system.
 
-## Research -- + TODO: path sim and particles
+## Research
 
 This is a short show case of what I have written during my time helping out at NYU....
 
-// TODO
+![](https://media.giphy.com/media/cRzlgFWa6JTvN8kReX/giphy.gif)
+![](https://media.giphy.com/media/dmSYtzdRaS97b0ipX5/giphy-downsized-large.gif)
 
 The first one shown above is the interactive particle system. The simulation is ran entirely on the GPU. As shown, the user can define particle paths by simply drawing on the screen with their mouse. These particles can also interact with in engine objects. The next screen shows particles bouncing off a bounding sphere.
 
-// TODO -- path sim -- A* path finding
+[//]: # ( TODO -- path sim -- A* path finding)
